@@ -1,11 +1,3 @@
-# Home
-
-**Project Name**: Library Management System (LMS)
-
-**Description**: This project is a service-oriented Library Management System developed to manage book lending, readers, and book inventory. It utilizes Spring Boot with Maven for dependency management, and possibly includes an ASR (Automatic Speech Recognition) feature to enhance user interaction. This documentation includes an overview of the current system, requirements, pipeline analysis, and historical performance improvements.
-
----
-
 # System-as-is (Reverse Engineering Design)
 
 ## Overview
