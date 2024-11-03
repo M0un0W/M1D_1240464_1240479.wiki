@@ -114,56 +114,29 @@ We will use UML diagrams for visual modeling.
 
 ![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-To-Be/Level%201/VPN%20Auth%20to%20Be.png)
 
-- Lending a Book
-
-3. **Implementation View**
-
-4. **Physical View**
-
 ### Level 2
-5. **Logical View**
+3. **Logical View**
 
 ![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-To-Be/Level%202/VLN2%20to%20Be.png)
 
-6. **Process View**
+4. **Process View**
 
 - Authenticate
 
 ![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-To-Be/Level%202/VPN2%20Auth%20to%20Be.png)
 
-- Lending a Book
-
-7. **Implementation View**
-
-8. **Physical View**
+5. **Physical View**
 
 ![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-To-Be/Level%202/VFN2%20to%20Be.png)
 
 ### Level 3
 
-9. **Process View**
+6. **Process View**
 
 - Auth User
 
 ![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-To-Be/Level%203/VPN3%20Auth%20to%20Be.png)
 
-- Lending a Book
-
-10. **Implementation View**
-
-11. **Physical View**
-
-### Level 4
-12. **Logical View**
+7. **Logical View**
 
 ![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-To-Be/Level%204/VLN4%20to%20Be.png)
-
-13. **Process View**
-
-- Authenticate
-
-- Lending a Book
-
-14. **Implementation View**
-
-15. **Physical View**
