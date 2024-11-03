@@ -13,13 +13,7 @@ The LMS is a distributed, service-oriented system that adheres to principles of 
   - **Java** (Spring Boot): Primary programming language and framework for RESTful service creation.
   - **Maven**: Manages project dependencies, builds, and configuration.
   - **Jenkins**: Automates the CI/CD process, including static analysis, testing, artifact creation, and deployment.
-  - **Testing Tools**: ES Lint, SonarQube for static analysis; Jenkins for running unit, integration, and mutation tests.
-
-## Architectural Diagram
-
-Include a diagram (if available) that visually represents the current architecture, detailing services, dependencies, and interactions with the database.
-
----
+  - **Testing Tools**: BlueOcean to check real-time pipeline process ; Jenkins for running unit, integration, and mutation tests.
 
 # Requirements
 
