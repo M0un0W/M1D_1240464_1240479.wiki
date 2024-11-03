@@ -3,7 +3,7 @@
 ## Introduction
 
 We will use a combination of the C4 and 4+1 View Model to represent the system architecture.
-![](C:\Users\IvoTrigoMoutinho\Desktop\1º Ano\1º Semestre\ARQSOFT\Repositorio\M1D_1240464_1240479\Views\System-As-Is\Level 1\VLN1.png)
+
 ### C4 Model:
 **Level 1**: System Context
 **Level 2**: Containers (applications and databases)
