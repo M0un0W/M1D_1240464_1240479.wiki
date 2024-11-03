@@ -23,7 +23,7 @@ We will use UML diagrams for visual modeling.
 ### Level 1
 1. **Logical View**
 
-![Captura de ecrã 2024-10-16 110612](https://github.com/user-attachments/assets/4b416855-eaba-4bb5-985f-52606bd5beec)
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-As-Is/Level%201/VLN1.png)
 
 2. **Process View**
 
