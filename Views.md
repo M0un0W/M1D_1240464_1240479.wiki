@@ -106,11 +106,13 @@ We will use UML diagrams for visual modeling.
 ### Level 1
 1. **Logical View**
 
-![Captura de ecrã 2024-10-16 110620](https://github.com/user-attachments/assets/be090e76-9019-4a68-a53e-6bde7ff7c125)
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-To-Be/Level%201/VLN1%20to%20Be.png)
 
 2. **Process View**
 
 - Authenticate
+
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-To-Be/Level%201/VPN%20Auth%20to%20Be.png)
 
 - Lending a Book
 
@@ -121,11 +123,13 @@ We will use UML diagrams for visual modeling.
 ### Level 2
 5. **Logical View**
 
-![Captura de ecrã 2024-10-16 110636](https://github.com/user-attachments/assets/488c9bf6-8941-41ec-bef5-ac893aca55c6)
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-To-Be/Level%202/VLN2%20to%20Be.png)
 
 6. **Process View**
 
 - Authenticate
+
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-To-Be/Level%202/VPN2%20Auth%20to%20Be.png)
 
 - Lending a Book
 
@@ -133,13 +137,15 @@ We will use UML diagrams for visual modeling.
 
 8. **Physical View**
 
-![image](https://github.com/user-attachments/assets/834afe84-1db4-4e83-b4a2-3726d16c70c4)
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-To-Be/Level%202/VFN2%20to%20Be.png)
 
 ### Level 3
 
 9. **Process View**
 
 - Auth User
+
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-To-Be/Level%203/VPN3%20Auth%20to%20Be.png)
 
 - Lending a Book
 
@@ -150,7 +156,7 @@ We will use UML diagrams for visual modeling.
 ### Level 4
 12. **Logical View**
 
-![Captura de ecrã 2024-10-16 110733](https://github.com/user-attachments/assets/a267f490-5a9c-4d31-bfe0-c200d0b84bb4)
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-To-Be/Level%204/VLN4%20to%20Be.png)
 
 13. **Process View**
 
@@ -161,59 +167,3 @@ We will use UML diagrams for visual modeling.
 14. **Implementation View**
 
 15. **Physical View**
-
-
-# Mapping between Views
-
-## System-As-Is
-
-### Level 1
-
-1. **Logic View - Implementation View**
-
-![Captura de ecrã 2024-10-27 111531](https://github.com/user-attachments/assets/b312a606-a548-4b00-9f6b-a41aabe77313)
-
-2. **Implementation View - Physical View**
-
-### Level 2
-
-3. **Logic View - Implementation View**
-
-![Captura de ecrã 2024-10-27 111827](https://github.com/user-attachments/assets/b8a028fc-10d7-4a34-ab25-74f7f989a67e)
-
-4. **Implementation View - Physical View**
-
-### Level 3
-
-5. **Logic View - Implementation View**
-6. **Implementation View - Physical View**
- 
-### Level 4
-
-7. **Logic View - Implementation View**
-
-![Captura de ecrã 2024-10-27 112307](https://github.com/user-attachments/assets/7fd38478-8a9a-4763-9665-761fed570a52)
-
-8. **Implementation View - Physical View**
-
-## System-To-Be
-
-### Level 1
-
-1. **Logic View - Implementation View**
-2. **Implementation View - Physical View**
-
-### Level 2
-
-3. **Logic View - Implementation View**
-4. **Implementation View - Physical View**
-
-### Level 3
-
-5. **Logic View - Implementation View**
-6. **Implementation View - Physical View**
- 
-### Level 4
-
-7. **Logic View - Implementation View**
-8. **Implementation View - Physical View**
