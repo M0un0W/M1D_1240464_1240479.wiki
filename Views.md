@@ -29,42 +29,42 @@ We will use UML diagrams for visual modeling.
 
 - Authenticate
 
-![Captura de ecrã 2024-10-16 163827](https://github.com/user-attachments/assets/5d389498-e3a1-4139-a232-843a03446641)
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-As-Is/Level%201/VPN1%20Auth.png)
 
 - Lending a Book
 
-![Captura de ecrã 2024-10-16 110534](https://github.com/user-attachments/assets/49674cce-13df-4c27-92e1-0d4d14bc7f56)
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-As-Is/Level%201/VPN1.png)
 
 3. **Implementation View**
 
-![Captura de ecrã 2024-10-16 110743](https://github.com/user-attachments/assets/70171928-376f-478f-b72f-688cee0288fe)
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-As-Is/Level%201/VIN1.png)
 
 4. **Physical View**
 
-![Captura de ecrã 2024-10-17 113742](https://github.com/user-attachments/assets/3baa85f5-0305-49e5-af02-54320244291f)
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-As-Is/Level%201/VFN1.png)
 
 ### Level 2
 5. **Logical View**
 
-![Captura de ecrã 2024-10-16 110626](https://github.com/user-attachments/assets/fa8d5918-9ca4-4cee-b27b-fb0576904a69)
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-As-Is/Level%202/VLN2.png)
 
 6. **Process View**
 
 - Authenticate
 
-![Captura de ecrã 2024-10-16 163852](https://github.com/user-attachments/assets/9122b0f1-32ca-47bd-8ee5-b484ad480c7d)
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-As-Is/Level%202/VPN2%20Auth.png)
 
 - Lending a Book
 
-![Captura de ecrã 2024-10-16 110525](https://github.com/user-attachments/assets/43b4a1bd-0486-40f6-be3d-f48033797c00)
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-As-Is/Level%202/VPN2.png)
 
 7. **Implementation View**
 
-![Captura de ecrã 2024-10-16 110751](https://github.com/user-attachments/assets/bbe52b38-1863-4e13-a7c7-64f7450067a4)
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-As-Is/Level%202/VIN2.png)
 
 8. **Physical View**
 
-![image](https://github.com/user-attachments/assets/e1241b56-9fd2-4be5-b279-7112d19e2f03)
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-As-Is/Level%202/VFN2.png)
 
 ### Level 3
 
@@ -72,34 +72,34 @@ We will use UML diagrams for visual modeling.
 
 - Auth User
 
-![Captura de ecrã 2024-10-16 163924](https://github.com/user-attachments/assets/c5093779-4534-47fb-aaa3-0442aa7fd353)
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-As-Is/Level%203/VPN3%20Auth.png)
 
 - Lending a Book
 
-![Captura de ecrã 2024-10-17 110138](https://github.com/user-attachments/assets/0a9248df-5067-4182-8b8b-96b2726c0413)
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-As-Is/Level%203/VPN3.png)
 
 10. **Implementation View**
 
-![Captura de ecrã 2024-10-16 110807](https://github.com/user-attachments/assets/0d371917-6c57-4a92-a264-6cba915944dd)
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-As-Is/Level%203/VIN3.png)
 
 ### Level 4
 12. **Logical View**
 
-![Captura de ecrã 2024-10-16 110654](https://github.com/user-attachments/assets/51050585-8ff3-4839-878f-d9e8ec110b47)
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-As-Is/Level%203/VLN3.png)
 
 13. **Process View**
 
 - Authenticate
 
-![Captura de ecrã 2024-10-16 163946](https://github.com/user-attachments/assets/6bfa0d6f-205d-43dc-8719-c905ed662be9)
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-As-Is/Level%204/VPN4%20Auth.png)
 
 - Lending a Book
 
-![Captura de ecrã 2024-10-16 110505](https://github.com/user-attachments/assets/aca8e40e-2196-40e7-a6dc-9a7044359b14)
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-As-Is/Level%204/VPN4.png)
 
 14. **Implementation View**
 
-![Captura de ecrã 2024-10-16 110816](https://github.com/user-attachments/assets/8c518a62-58f4-4457-8747-aedb8b83c016)
+![](https://github.com/M0un0W/M1D_1240464_1240479/blob/main/Views/System-As-Is/Level%204/VIN4.png)
 
 ## System-To-Be
 
