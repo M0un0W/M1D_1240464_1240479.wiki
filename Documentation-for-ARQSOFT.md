@@ -1,4 +1,4 @@
-Here will reside all the documenation generated for the design and implementation phase of this project.
+Here will reside all the documentation generated for the design and implementation phase of this project.
 
 
 ***
