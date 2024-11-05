@@ -79,10 +79,6 @@ This section highlights measurable improvements in system performance and functi
 
 - **Current State**: Present metrics showing enhanced performance and lower latency in key operations.
 
-## Example Chart/Graph (if data is available)
-
-If possible, include performance charts showing improvements over time, focusing on reduced response times, increased throughput, or higher test coverage.
-
 ---
 
 # Additional Resources
